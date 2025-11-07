@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garagiste Indépendant - Sidi Bel Abbès</title>
+
+  <!-- شعار صغير يظهر في تبويب المتصفح -->
+  <link rel="icon" type="image/png" href="images/logo-top.png">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Arial", sans-serif;
+      background: #000 url('images/logo-fond.png') no-repeat center center fixed;
+      background-size: 400px auto;
+      color: #fff;
+    }
+
+    header {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      border-bottom: 3px solid #ff6600;
+    }
+
+    header img {
+      width: 150px;
+    }
+
+    h1 {
+      color: #ff6600;
+      margin: 10px 0 0;
+      font-size: 26px;
+    }
+
+    p.slogan {
+      font-style: italic;
+      color: #ccc;
+    }
+
+    section {
+      padding: 30px 15px;
+      max-width: 1000px;
+      margin: auto;
+      background-color: rgba(0, 0, 0, 0.6);
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #ff6600;
+      padding-bottom: 5px;
+      color: #ff6600;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .service {
+      background: #222;
+      border: 1px solid #ff6600;
+      border-radius: 8px;
+      padding: 15px;
+      width: 280px;
+      text-align: center;
+    }
+
+    .service h3 {
+      color: #ff6600;
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      border-top: 3px solid #ff6600;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ff6600;
+      text-decoration: none;
+    }
+
+    .contact {
+      margin: 10px 0;
+    }
+
+    .actualites {
+      background: #111;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+
+    .actualites p {
+      color: #ccc;
+      font-style: italic;
+    }
+
+    .arabic {
+      direction: rtl;
+      text-align: right;
+      font-family: "Arial", sans-serif;
+      margin-top: 20px;
+    }
+
+    /* زر واتساب دائري */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      text-decoration: none;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      transition: transform 0.2s;
+      z-index: 999;
+    }
+
+    .whatsapp-btn:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- شعار المؤسسة -->
+  <header>
+    <img src="images/logo-top.png" alt="Logo Garagiste Indépendant">
+    <h1>Garagiste Indépendant</h1>
+    <p class="slogan">Mécanique Générale - Diagnostic - Entretien</p>
+  </header>
+
+  <!-- الخدمات -->
+  <section>
+    <h2>Nos Services / خدماتنا</h2>
+    <div class="services">
+      <div class="service"><h3>Diagnostic / Scanner</h3><p>Contrôle complet et précis du système électronique.</p></div>
+      <div class="service"><h3>Vidange</h3><p>Remplacement d’huile et filtre à huile pour toutes marques.</p></div>
+      <div class="service"><h3>Suspension</h3><p>Réparation et entretien des amortisseurs et ressorts.</p></div>
+      <div class="service"><h3>Freinage</h3><p>Changement de plaquettes, disques et purge du système.</p></div>
+      <div class="service"><h3>Climatisation</h3><p>Diagnostic, recharge et entretien du système AC.</p></div>
+      <div class="service"><h3>Mécanique Générale</h3><p>Réparation complète moteur, boîte, et systèmes mécaniques.</p></div>
+      <div class="service"><h3>Entretien complet</h3><p>Inspection générale, réglage et nettoyage.</p></div>
+      <div class="service"><h3>Service rapide</h3><p>Interventions rapides et efficaces sans rendez-vous.</p></div>
+    </div>
+
+    <!-- القسم العربي -->
+    <div class="arabic">
+      <h2>خدماتنا</h2>
+      <ul>
+        <li>تشخيص إلكتروني دقيق (سكانر)</li>
+        <li>تغيير الزيت والفلاتر (فيدانج)</li>
+        <li>إصلاح نظام التعليق (سسبونسيون)</li>
+        <li>إصلاح نظام الفرامل</li>
+        <li>صيانة نظام التكييف</li>
+        <li>ميكانيك عامة (Réparation moteur et boîte)</li>
+        <li>صيانة شاملة</li>
+        <li>خدمة سريعة</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- قسم المستجدات -->
+  <section class="actualites">
+    <h2>Actualités / المستجدات</h2>
+    <p>Aucune actualité pour le moment / لا توجد مستجدات حالياً</p>
+  </section>
+
+  <!-- معلومات الاتصال -->
+  <footer>
+    <div class="contact">
+      <p>📞 Téléphone / واتساب: <a href="https://wa.me/213666391972" target="_blank">0666391972</a></p>
+      <p>📍 Adresse: <a href="https://maps.app.goo.gl/5h8tYiX9gkGtUw9E8?g_st=ipc" target="_blank">Sidi Bel Abbès, Algérie</a></p>
+      <p>🔧 Mécanique générale & Entretien complet</p>
+    </div>
+    <p>&copy; 2025 Garagiste Indépendant. Tous droits réservés.</p>
+  </footer>
+
+  <!-- زر واتساب -->
+  <a href="https://wa.me/213666391972" class="whatsapp-btn" target="_blank" title="Contacter sur WhatsApp">💬</a>
+
+</body>
+
+</html>
